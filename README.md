@@ -2,7 +2,7 @@
 
 A comprehensive web-based attendance management system built with Flask, featuring real-time attendance tracking, automated notifications, and detailed analytics.
 
-## ✨Features
+## Features
 
 - **Real-time Attendance Tracking**: Mark attendance with timestamps and status (Present/Absent/Late)
 - **Student Management**: Add, edit, and delete student records
