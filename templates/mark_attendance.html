@@ -1,0 +1,23 @@
+<!--templates/mark_attendance.html-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mark Attendance</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/mark.css')}}" >
+</head>
+<body>
+    <h1>Mark Attendance for Today</h1>
+    <form method="POST">
+        {% for sub in subjects %}
+            <div id="subject_div">
+                <b>{{ sub.Subject }}</b> :
+                <div id="mark_sub">
+                    <button type="submit" name="{{ sub.Subject }}" value="Present">✅ Present</button>
+                    <button type="submit" name="{{ sub.Subject }}" value="Absent">❌ Absent</button>
+                    <button type="submit" name="{{ sub.Subject }}" value="No Class">➖ No Class</button>
+                </div>
+            </div>
+        {% endfor %}
+    </form>
+</body>
+</html>

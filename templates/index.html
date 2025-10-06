@@ -1,0 +1,19 @@
+<!--templates/index.html-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance Tracker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/index.css')}}">
+</head>
+<body>
+    <h1>📚 Attendance Tracker</h1>
+    <br>
+    <div id="main">
+        <a href="/mark_attendance" class="anchor">Mark Attendance</a> 
+        <br> 
+        <a href="/subjects" class="anchor">All Subjects Status</a>
+        <br>
+        <a href="/add_sub" class="anchor">Add Subject</a>
+    </div>
+</body>
+</html>

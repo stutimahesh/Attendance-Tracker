@@ -1,0 +1,47 @@
+/*static/css/index.css*/
+body {
+    background-color:antiquewhite;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    background: linear-gradient(135deg, #A87363, #2b1e1e);
+    color: white; 
+    padding: 2rem 0;
+    font-size: 3rem;
+    border-bottom: 4px solid #A87363; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#main {
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.anchor {
+    background-color: #D6A68C;
+    color: #2b1e1e;
+    text-decoration: none;
+    font-size: 2rem;
+    width: 250px;
+    text-align: center;
+    padding: 1rem 0;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.anchor:hover {
+    background-color: #A87363; 
+    color: white;
+    transform: scale(1.05);
+}

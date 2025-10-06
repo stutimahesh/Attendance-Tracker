@@ -1,0 +1,85 @@
+/*static/css/subjects.css*/
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* background: #f9f9f9; */
+    background-color:antiquewhite;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    background: linear-gradient(135deg, #A87363, #2b1e1e);
+    color: white;
+    margin: 0;
+    padding: 2rem;
+    font-size: 2.5rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+form {
+    margin: 2rem auto;
+    text-align: center;
+    background: white;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    width: fit-content;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+form input[type="number"] {
+    padding: 0.4rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 70px;
+    text-align: center;
+    margin: 0 0.5rem;
+}
+
+form button {
+    padding: 0.5rem 1.2rem;
+    border: none;
+    border-radius: 6px;
+    background: #2b1e1e;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+form button:hover {
+    background: #A87363;
+}
+
+table {
+    border-collapse: collapse;
+    width: 85%;
+    margin: 2rem auto;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    font-size: 1rem;
+}
+
+th {
+    background: #A87363;
+    color: white;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+}
+
+tr:hover {
+    background-color: #f1f7ff;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}

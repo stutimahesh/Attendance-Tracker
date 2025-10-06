@@ -1,0 +1,47 @@
+<!--templates/subjects.html-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All Subjects</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/subjects.css')}}" >
+    <style>
+        .status-green {
+            background-color: #d4edda !important;
+            color: #155724 !important;
+            font-weight: bold;
+        }
+        .status-red {
+            background-color: #f8d7da !important;
+            color: #721c24 !important;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>📊 All Subjects Attendance</h1>
+    <form method="POST" action="/set_min">
+        Minimum Required Attendance:
+        <input type="number" name="min_att" value="{{ min_req }}">
+        <button type="submit">Update</button>
+    </form>
+
+    <table>
+        <tr>
+            <th>Subject</th>
+            <th>Total</th>
+            <th>Present</th>
+            <th>Absent</th>
+            <th>Percentage</th>
+        </tr>
+        {% for sub in subjects %}
+        <tr>
+            <td>{{ sub.Subject }}</td>
+            <td>{{ sub.Total }}</td>
+            <td>{{ sub.Present }}</td>
+            <td>{{ sub.Absent }}</td>
+            <td class="status-{{ sub.Status }}">{{ sub.Percent }}%</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
